@@ -1,0 +1,105 @@
+{
+  "mobiles": [
+    {
+      "id": "1",
+      "brand": "Samsung",
+      "model": "Galaxy S24",
+      "price": "74999",
+      "ram": "8GB",
+      "storage": "256GB",
+      "colour": "Phantom Black",
+      "image": "https://static01.galaxus.com/productimages/4/2/9/1/5/5/9/3/5/6/4/9/2/4/5/3/8/1/8/98f04b4b-b465-40ad-b545-59fd8816c457.jpg_sea.jpeg"
+    },
+    {
+      "id": "2",
+      "brand": "Apple",
+      "model": "iPhone 15",
+      "price": "69900",
+      "ram": "6GB",
+      "storage": "128GB",
+      "colour": "Blue",
+      "image": "https://www.dateks.lv/images/pic/2400/2400/039/2251.jpg"
+    },
+    {
+      "id": "3",
+      "brand": "OnePlus",
+      "model": "12R",
+      "price": "39999",
+      "ram": "8GB",
+      "storage": "256GB",
+      "colour": "Cool Blue",
+      "image": "https://www.itweak.in/images/blogs_images/oneplus-12r.webp"
+    },
+    {
+      "id": "4",
+      "brand": "Redmi",
+      "model": "Note 13 Pro",
+      "price": "24999",
+      "ram": "8GB",
+      "storage": "128GB",
+      "colour": "Midnight Black",
+      "image": "https://assets.mi.al/media/2024/05/d5bf6c9b-mi309-1.jpg"
+    },
+    {
+      "id": "5",
+      "brand": "Vivo",
+      "model": "V30",
+      "price": "33999",
+      "ram": "8GB",
+      "storage": "256GB",
+      "colour": "Peacock Green",
+      "image": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1709187586496/afdab1a8cce0dae0ada2446f456fcc69.png"
+    },
+    {
+      "id": "6",
+      "brand": "Realme",
+      "model": "GT 6T",
+      "price": "30999",
+      "ram": "8GB",
+      "storage": "256GB",
+      "colour": "Fluid Silver",
+      "image": "https://cdn.beebom.com/mobile/2024/05/Realme-GT-6T-1.png"
+    },
+    {
+      "id": "7",
+      "brand": "Motorola",
+      "model": "Edge 50 Pro",
+      "price": "31999",
+      "ram": "12GB",
+      "storage": "256GB",
+      "colour": "Black Beauty",
+      "image": "https://www.multibrandproject.it/pimages/Motorola-Edge-50-Pro-512Gb-12Gb-RAM-5G-Luxe-Lavender-EU-big-19767-854.jpg"
+    },
+    {
+      "id": "8",
+      "brand": "Google",
+      "model": "Pixel 8",
+      "price": "75999",
+      "ram": "8GB",
+      "storage": "128GB",
+      "colour": "Obsidian",
+      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/173/17306/17306965.jpg"
+    },
+    {
+      "id": "9",
+      "brand": "Nothing",
+      "model": "Phone 2a",
+      "price": "23999",
+      "ram": "8GB",
+      "storage": "128GB",
+      "colour": "Black",
+      "image": "https://i5.walmartimages.com/seo/Nothing-Phone-2a-Smartphone-Unlocked-5G-Android-Phone-Dimensity-7200-Pro-50MP-Dual-Camera-Cell-Phone-6-7-AMOLED-Display-5000mAh-Battery-NFC-White-8-1_90564a63-0d0e-495d-8006-137c4dc5d250.768dbce81a50bbe9b7b349631b32d488.png?odnBg=FFFFFF&odnHeight=768&odnWidth=768"
+    },
+    {
+      "id": "10",
+      "brand": "POCO",
+      "model": "X6 Pro",
+      "price": "26999",
+      "ram": "8GB",
+      "storage": "256GB",
+      "colour": "Racing Grey",
+      "image": "https://i02.appmifile.com/80_item_hk/08/01/2024/ccee9581cb6b46b59345a791734d8f84.png"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
